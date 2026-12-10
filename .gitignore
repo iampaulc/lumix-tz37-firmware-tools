@@ -1,0 +1,4 @@
+ghidra_work/
+*.tmp*
+*.log
+*.zip
